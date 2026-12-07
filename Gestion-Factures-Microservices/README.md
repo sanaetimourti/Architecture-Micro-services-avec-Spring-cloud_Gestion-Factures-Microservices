@@ -69,9 +69,5 @@ Créer d'abord un client et des produits via les endpoints POST. Les bases H2 so
 
 Console H2 : `/h2-console` sur les ports 8081, 8082 et 8083 (JDBC URL `jdbc:h2:mem:<service>Db`, user `sa`, mot de passe vide).
 
-## Référence pédagogique
-
-Structure inspirée du dépôt public de Mohamed Youssfi :
-https://github.com/mohamedYoussfi/micro-services-app
 
 Ce projet est une implémentation dédiée au sujet « Gestion de factures ». Les versions retenues sont Spring Boot 3.3.5, Spring Cloud 2023.0.3 et Java 21.
